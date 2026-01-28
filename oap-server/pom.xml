@@ -65,6 +65,14 @@
     </properties>
 
     <dependencies>
+        <!-- 在 OAP 项目的 pom.xml 中添加 -->
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <!-- 推荐使用 8.0+ 版本，兼容 MySQL 5.7/8.0，且适配高版本 JDK -->
+            <version>8.0.33</version>
+            <scope>runtime</scope>
+        </dependency>
         <dependency>
             <groupId>org.slf4j</groupId>
             <artifactId>slf4j-api</artifactId>
